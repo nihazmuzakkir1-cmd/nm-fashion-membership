@@ -1,0 +1,17 @@
+{% extends "base.html" %}{% block content %}
+<section class="hero"><p class="eyebrow">EXCLUSIVE CUSTOMER PROGRAM</p><h1>PREMIUM<br><span>MEMBERSHIP</span></h1>
+<p class="lead">Join the NM FASHION family.</p><div class="offer"><strong>₹151</strong><span>MEMBERSHIP FEE</span><b>30% OFF</b><small>On purchases above ₹500*</small></div>
+<div class="gift">LUCKY DRAW: Shop for ₹1,500 or more for a chance to win gifts!*</div></section>
+<section class="panel"><h2>Become a Member</h2><p class="muted">Fill in your details. The shop will confirm your membership payment.</p>
+<form action="/join" method="post"><label>Full name<input name="name" required maxlength="100" placeholder="Your name"></label>
+<label>Mobile number<input name="phone" required inputmode="tel" pattern="[0-9+() -]{8,18}" placeholder="Your mobile number"></label>
+<label>Address <textarea name="address" rows="2" placeholder="Optional"></textarea></label>
+<button type="submit">JOIN NM FASHION</button></form></section>
+<p class="terms">*Discount applies to purchases above ₹500. Lucky draw eligibility and prize details are subject to the shop's published rules. Membership validity: 1 year from issue date. Membership becomes active after shop confirmation of payment.</p>
+<div class="contactbox">
+  <p>NEED HELP? CONTACT NM FASHION</p>
+  <a class="buttonlink" href="https://wa.me/919395433499" target="_blank" rel="noopener">WhatsApp: 9395433499</a>
+  <a class="calllink" href="tel:+919395433499">Call: 9395433499</a>
+</div>
+<p class="adminlink"><a href="/admin/login">Admin login</a></p>
+{% endblock %}

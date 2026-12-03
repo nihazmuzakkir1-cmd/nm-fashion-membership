@@ -1,0 +1,5 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NM FASHION Membership</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><header><div class="brand"><span class="monogram">NM</span><div><b>NM FASHION</b><small>WEAR BETTER • LIVE BETTER</small></div></div></header>
+<main>{% with messages = get_flashed_messages() %}{% if messages %}<div class="notice">{{ messages[0] }}</div>{% endif %}{% endwith %}{% block content %}{% endblock %}</main>
+<footer>© NM FASHION • Stay Stylish • Save More</footer></body></html>
